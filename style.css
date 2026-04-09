@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #fdf2e3; /* Soft cream background */
+    color: #333;
+    overflow-x: hidden;
+}
+
+header {
+    padding: 20px 10%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #5d4037;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #a67c52;
+}
+
+.contact-btn {
+    background-color: #4b2c20;
+    color: #fff;
+    padding: 10px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Hero Section */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 10%;
+    min-height: 80vh;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.blob-shape {
+    width: 400px;
+    height:400px;
+    background:#e9c793;
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+    border: 2px solid #a67c52;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    position: relative;
+}
+
+.blob-shape img {
+    width: 110%;
+    height: auto;
+    object-fit: cover;
+}
+
+.hero-text {
+    flex: 1;
+    padding-left: 50px;
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.hero-text h1 span {
+    color: #a67c52;
+    text-shadow: 1px 1px 10px rgba(166, 124, 82, 0.3);
+}
+
+.hero-text h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.hero-text h2 span {
+    background: #d7c0a7;
+    padding: 0 10px;
+    border-radius: 5px;
+}
+
+.hero-text p {
+    line-height: 1.6;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+/* Social Icons */
+.social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 45px;
+    height: 45px;
+    border: 1px solid #ccc;
+    border-radius: 50%;
+    margin-right: 15px;
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background-color: #a67c52;
+    color: white;
+    border-color: #a67c52;
+}
